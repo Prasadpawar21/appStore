@@ -1,0 +1,14 @@
+/* Write your CSS here */
+.tab-items {
+  background-color: transparent;
+  border: none;
+  font-family: 'Roboto';
+  color: #7b8794;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.active-tab {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+}
