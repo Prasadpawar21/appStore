@@ -1,18 +1,14 @@
-# React + Vite
+Description : Built a AppStore app by applying the concepts by applying the concepts of react js such as "functional" and "class" Componets , react states (controlled and uncontrolled) ,basics of javascript , HTML/CSS , etc .
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img width="1912" height="970" alt="image" src="https://github.com/user-attachments/assets/bb6e053e-5b2c-4672-b07c-b2f02139bf36" />
 
-Currently, two official plugins are available:
+Functionality : The app have the following functionalities - 
+1. Initially, the Social tab is active and the apps with Social as their category are displayed .
+2. When a value is provided in the search input : The apps in the active category, that include search input value in their name are displayed . When another tab is clicked, the apps in the corresponding category, that include search input value in their name are displayed .
+3. The search should be case insensitive .
+4. When the search input is empty, all the apps in the active category are displayed , when another tab is clicked, the apps in the corresponding category are displayed .
+5. The AppStore component is provided with tabsList . It consists of a list of tabItem objects with the following properties in each tabItem object - { tabId: String , displayText:String } .
+6. The AppStore component is provided with appsList. It consists of a list of app objects with the following properties in each app object { appId:Number , 
+appName:String , imageUrl:String ,category:String } .
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ Deployment : https://prasad512.ccbp.tech/
