@@ -1,4 +1,4 @@
-Description : Built a AppStore app by applying the concepts by applying the concepts of react js such as "functional" and "class" Componets , react states (controlled and uncontrolled) ,basics of javascript , HTML/CSS , etc .
+Description : Built a AppStore app by applying the concepts by applying the concepts of react js such as "Multi-State-Componets" , List filtering using states and search input , "functional" and "class" Componets , react states (controlled and uncontrolled) ,basics of javascript , HTML/CSS , etc .
 
 <img width="1912" height="970" alt="image" src="https://github.com/user-attachments/assets/bb6e053e-5b2c-4672-b07c-b2f02139bf36" />
 
